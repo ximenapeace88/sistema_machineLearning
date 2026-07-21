@@ -1,0 +1,10 @@
+{
+  "random_forest": {
+    "cv_r2_promedio": 0.9722390075099907,
+    "cv_r2_desviacion": 0.008730092384515373
+  },
+  "extra_trees": {
+    "cv_r2_promedio": 0.9521128654052078,
+    "cv_r2_desviacion": 0.017355749818687143
+  }
+}

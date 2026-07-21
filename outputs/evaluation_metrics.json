@@ -1,0 +1,34 @@
+{
+  "random_forest": {
+    "mejores_hiperparametros": {
+      "n_estimators": 200,
+      "min_samples_split": 10,
+      "min_samples_leaf": 2,
+      "max_features": null,
+      "max_depth": null,
+      "bootstrap": true
+    },
+    "mae": 2.02735749161397,
+    "rmse": 4.335238235781228,
+    "r2": 0.9823796478716499,
+    "mape": 56.35034610408645,
+    "cv_r2_promedio": 0.9722390075099907,
+    "cv_r2_desviacion": 0.008730092384515373
+  },
+  "extra_trees": {
+    "mejores_hiperparametros": {
+      "n_estimators": 200,
+      "min_samples_split": 10,
+      "min_samples_leaf": 2,
+      "max_features": null,
+      "max_depth": null,
+      "bootstrap": true
+    },
+    "mae": 2.81282399067628,
+    "rmse": 5.912697758380964,
+    "r2": 0.9672236940008566,
+    "mape": 75.56344414704853,
+    "cv_r2_promedio": 0.9521128654052078,
+    "cv_r2_desviacion": 0.017355749818687143
+  }
+}
