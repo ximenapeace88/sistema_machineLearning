@@ -1,0 +1,18 @@
+# Entorno
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Artefactos generados (se regeneran con el entrenamiento)
+models/*.pkl
+outputs/*.json
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Sistema operativo / editor
+.DS_Store
+.idea/
+.vscode/
